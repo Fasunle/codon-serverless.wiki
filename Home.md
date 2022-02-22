@@ -2,4 +2,4 @@
 
 We have seen your work
 
-Just continue to make us happy
+Simple Authentication using AWS Cognito
